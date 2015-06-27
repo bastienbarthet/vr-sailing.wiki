@@ -1,12 +1,12 @@
-#A quick review of the project.
+# A quick review of the project.
 
-= Introduction =
+## Introduction
 
 Here is a quick review of the vr-sailing project.
 The aim is basically to control a downsized boat using a portable device such as a smartphone.
 
 
-= Details =
+## Details
 
 This project consist in several parts : 
 
